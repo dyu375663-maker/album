@@ -1,0 +1,6 @@
+{
+  "name": "Monograph — 포토 앨범 스튜디오",
+  "description": "여러 장의 사진을 한 쪽에 한 장씩 담아 제목과 설명을 적고 PDF로 저장하는 디지털 포토 앨범",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
